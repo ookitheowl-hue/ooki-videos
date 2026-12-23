@@ -26,4 +26,4 @@ Kanaal: Ooki the Owl, UCuLv-YBt6TCqlH-9YR72K5A. Engels, voor peuters en kleuters
 8. Zet de scripts in `examples/`, vul `videos.json` aan en push naar `main`. Nooit persoonlijke gegevens of wachtwoorden in deze repo: hij is openbaar.
 
 ## Publicatie (tijd in het Verenigd Koninkrijk)
-Maandag 14:00, woensdag 14:00, zaterdag 09:00. De video wordt de avond ervoor gemaakt en als prive ingepland.
+Dinsdag 09:00, vrijdag 14:00, zondag 10:00. De video wordt de avond ervoor gemaakt en als prive ingepland.
