@@ -1,0 +1,8 @@
+voice/
+__pycache__/
+*.mp4
+*.wav
+*.npy
+sheet*.png
+part*
+werk/
